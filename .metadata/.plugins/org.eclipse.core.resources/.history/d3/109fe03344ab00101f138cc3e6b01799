@@ -1,0 +1,20 @@
+package com.Entity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
+public class Doctor {
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+private int id;
+private String dname ;
+@Column(unique = true, nullable = false)
+private String demail;
+@Column(nullable = false)
+private String dpassword;
+private String specialist;
+}

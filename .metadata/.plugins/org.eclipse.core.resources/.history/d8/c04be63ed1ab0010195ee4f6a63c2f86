@@ -1,0 +1,8 @@
+package com.Servlets;
+
+import javax.servlet.annotation.WebServlet;
+
+@WebServlet("/DoctorLogin")
+public class DoctorLogin {
+
+}

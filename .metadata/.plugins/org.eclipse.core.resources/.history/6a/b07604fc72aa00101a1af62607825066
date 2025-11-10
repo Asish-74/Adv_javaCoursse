@@ -1,0 +1,132 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Management System</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero {
+            height: 85vh;
+            background: url('assets/images/hospital-bg.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #0d6efd;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.jsp"><i class="bi bi-hospital"></i> MediCare+</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.jsp">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="doctor/listDoctors.jsp">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="patient/listPatients.jsp">Patients</a></li>
+        <li class="nav-item"><a class="nav-link" href="appointment/listAppointments.jsp">Appointments</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.jsp">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center">
+  <div class="container">
+    <h1>Welcome to MediCare+ Hospital System</h1>
+    <p>Your trusted platform for managing Doctors, Patients & Appointments efficiently.</p>
+    <a href="login.jsp" class="btn btn-light btn-lg mt-3"><i class="bi bi-box-arrow-in-right"></i> Get Started</a>
+  </div>
+</section>
+
+<!-- Features Section -->
+<div class="container my-5">
+  <div class="row text-center mb-4">
+    <h2 class="fw-bold text-primary">Our Management Modules</h2>
+    <p class="text-muted">Streamlined access for Admin, Doctors & Patients</p>
+  </div>
+
+  <div class="row g-4">
+    <!-- Doctor Flow -->
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-person-badge fs-1 text-primary mb-3"></i>
+          <h5 class="card-title">Doctor Management</h5>
+          <p class="card-text">Add departments, register doctors & view all doctors by specialization.</p>
+          <a href="doctor/listDoctors.jsp" class="btn btn-outline-primary">Manage Doctors</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Patient Flow -->
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-people fs-1 text-success mb-3"></i>
+          <h5 class="card-title">Patient Management</h5>
+          <p class="card-text">Register, update or delete patient details and maintain records securely.</p>
+          <a href="patient/listPatients.jsp" class="btn btn-outline-success">Manage Patients</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Appointment Flow -->
+    <div class="col-md-4">
+      <div class="card border-0 shadow-sm p-3">
+        <div class="card-body text-center">
+          <i class="bi bi-calendar2-check fs-1 text-danger mb-3"></i>
+          <h5 class="card-title">Appointment Scheduler</h5>
+          <p class="card-text">Book appointments between doctors and patients & view schedules easily.</p>
+          <a href="appointment/listAppointments.jsp" class="btn btn-outline-danger">View Appointments</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p class="mb-0">© 2025 MediCare+ | Designed by <b>Asish</b></p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

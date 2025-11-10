@@ -1,0 +1,93 @@
+package com.Driver;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+import com.Entity.Owner;
+import com.Entity.Pets;
+import com.Services.OwnerPetServices;
+
+public class Owner_Pet_Driever {
+public static void main(String[] args) {
+	OwnerPetServices services= new OwnerPetServices();
+	Scanner sc= new Scanner(System.in);
+	System.out.println("Enter 1 To save Data: ");
+	System.out.println("Enter 2 To Save more Pets in Existing Owner: ");
+	System.out.println("Enter 5 To exit: ");
+	int key = sc.nextInt();
+	boolean flag=true;
+	
+	while(flag) {
+		switch (key) {
+		case 1:
+			Pets pets=new Pets();
+//			System.out.println("Enter the Pet Details");
+//			System.out.println("Enter the Pet ID : ");
+//			int pid=sc.nextInt();
+//			pets.setPid(pid);
+//			sc.nextLine();
+//			System.out.println("Enter the Pet Name: ");
+//			pets.setPname(sc.nextLine());
+//			System.out.println("Enter the Pet Type: ");	
+//			pets.setType(sc.next());
+			
+			Owner owner= new Owner();
+			System.out.println("Now Enter the Owner Details");
+			System.out.println("Enter the Owner ID : ");
+			int oid=sc.nextInt();
+			owner.setId(oid);
+			sc.nextLine();
+			System.out.println("Enter the Owner Name: ");
+			owner.setName(sc.nextLine());
+			
+			List<Pets> list = new ArrayList<Pets>();
+			boolean flag2= true;
+			int inp=sc.nextInt();
+			
+			while(flag2) {
+				if(inp==1) {
+					System.out.println("Enter the Pet Details");
+					System.out.println("Enter the Pet ID : ");
+					int pid=sc.nextInt();
+					pets.setPid(pid);
+					sc.nextLine();
+					System.out.println("Enter the Pet Name: ");
+					pets.setPname(sc.nextLine());
+					System.out.println("Enter the Pet Type: ");	
+					pets.setType(sc.next());
+				}else flag2=false;
+			}
+			pets.setOwner(owner);
+			list.add(pets);
+			owner.setPet(list);
+			services.saveOwner(owner);
+			System.out.println("Owner and pet deatils saved");
+//			services.savePets(pets);
+			break;
+		case 2:
+//			Owner owner1= new Owner();
+//			System.out.println("Add Pets Existing Owner");
+//			System.out.println("Enter the owner ID: ");
+//			int id=sc.nextInt();
+//			Pets pets1=new Pets();
+//			System.out.println("Enter the Pet Details");
+//			System.out.println("Enter the Pet ID : ");
+//
+//			pets1.setPid(sc.nextInt());
+//			sc.nextLine();
+//			System.out.println("Enter the Pet Name: ");
+//			pets1.setPname(sc.nextLine());
+//			System.out.println("Enter the Pet Type: ");
+//			pets1.setType(sc.next());
+//			owner1.setPet(pets1);
+//			pets1.setOwner(owner1);
+//			services.savePets_ExistingOwner(oid, pets1);
+			break;
+		default:
+			break;
+		}
+	}
+	
+}
+}

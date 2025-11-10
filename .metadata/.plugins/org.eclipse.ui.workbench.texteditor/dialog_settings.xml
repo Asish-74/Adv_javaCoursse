@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<item key="selection" value=""/>
+		<list key="findhistory">
+			<item value="asish"/>
+			<item value="regis"/>
+			<item value="register"/>
+			<item value="form-control"/>
+			<item value="form-control-lg"/>
+			<item value=".form-control-lg"/>
+			<item value="register-card"/>
+			<item value="form"/>
+			<item value="oid"/>
+			<item value="deleteAcc"/>
+			<item value="navbar"/>
+			<item value="get"/>
+			<item value="tri"/>
+			<item value="Student"/>
+			<item value="scr"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="646"/>
+		<item key="DIALOG_Y_ORIGIN" value="349"/>
+	</section>
+</section>

@@ -1,0 +1,5 @@
+127.0.0.1 - - [21/Aug/2025:09:12:35 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:09:12:36 +0530] "GET /demoServlet2/index.jsp HTTP/1.1" 200 2399
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:09:12:36 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:09:16:26 +0530] "GET /demoServlet2/register?id=&name=&age=&gender=&dob=&school= HTTP/1.1" 404 776
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:09:16:44 +0530] "GET /demoServlet2/register?id=&name=&age=&gender=&dob=25-08-2003&school= HTTP/1.1" 404 776

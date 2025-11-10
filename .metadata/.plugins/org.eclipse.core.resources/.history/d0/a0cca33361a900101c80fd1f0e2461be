@@ -1,0 +1,16 @@
+package com.Entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
+
+@Entity
+public class Owner {
+@Id
+private int id;
+private String name ;
+private int age ;
+
+@OneToOne
+private Pets pet;
+}

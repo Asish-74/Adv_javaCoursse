@@ -1,0 +1,7 @@
+package com.Services;
+
+import jakarta.persistence.Persistence;
+
+public class AdminServices {
+	Persistence.createEntityManagerFactory("asish");
+}

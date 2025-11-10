@@ -1,0 +1,28 @@
+package com.Servlets;
+
+import java.io.IOException;
+import java.util.List;
+
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import com.Entity.Admin;
+import com.Services.AdminServices;
+
+@WebServlet("/AdminLogin")
+public class AdminLogin extends HttpServlet {
+@Override
+protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	String email = req.getParameter("email");
+	String password=req.getParameter("password");
+	Admin admin=new Admin();
+	AdminServices services=new AdminServices();
+	List<Admin> list= services.fetch(email, password);
+	if(!list.isEmpty()) {
+		req.getRequestDispatcher("AdminHome.jsp")
+	}
+}
+}

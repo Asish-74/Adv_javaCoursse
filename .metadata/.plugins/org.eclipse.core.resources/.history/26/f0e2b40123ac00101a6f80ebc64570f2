@@ -1,0 +1,28 @@
+@WebServlet("/AdminLogin")
+public class AdminLogin extends HttpServlet {
+    @Override
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp)
+            throws ServletException, IOException {
+        
+        String email = req.getParameter("email");
+        String password = req.getParameter("password");
+
+        AdminServices services = new AdminServices();
+        List<Admin> list = services.fetch(email, password);
+
+        if (!list.isEmpty()) {
+            Admin adminObj = list.get(0);
+
+            HttpSession session = req.getSession();
+            session.setAttribute("adminName", adminObj.getName());
+            session.setAttribute("email", email);
+
+            RequestDispatcher dispatcher = req.getRequestDispatcher("AdminDashboard.jsp");
+            dispatcher.forward(req, resp);
+        } else {
+            req.setAttribute("errorMessage", "Invalid credentials!");
+            RequestDispatcher dispatcher = req.getRequestDispatcher("AdminLogin.jsp");
+            dispatcher.forward(req, resp);
+        }
+    }
+}

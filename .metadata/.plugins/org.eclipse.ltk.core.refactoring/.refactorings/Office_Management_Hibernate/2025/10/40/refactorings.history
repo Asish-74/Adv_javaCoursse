@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.Services.ManagerServices&apos; to &apos;OfficeServices&apos;&#x0D;&#x0A;- Original project: &apos;Office_Management_Hibernate&apos;&#x0D;&#x0A;- Original element: &apos;com.Services.ManagerServices&apos;&#x0D;&#x0A;- Renamed element: &apos;com.Services.OfficeServices&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;ManagerServices&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.Services{ManagerServices.java[ManagerServices" matchStrategy="1" name="OfficeServices" qualified="false" references="true" similarDeclarations="false" stamp="1759385602475" textual="false" version="1.0"/>
+</session>

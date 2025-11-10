@@ -1,0 +1,7 @@
+127.0.0.1 - - [27/Sep/2025:14:34:07 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:09 +0530] "GET /Employe_Management_Hibernate/ HTTP/1.1" 200 4017
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:09 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:20 +0530] "GET /Employe_Management_Hibernate/optional.jsp HTTP/1.1" 200 2089
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:24 +0530] "GET /Employe_Management_Hibernate/register.jsp HTTP/1.1" 200 3487
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:28 +0530] "GET /Employe_Management_Hibernate/login.jsp HTTP/1.1" 200 2872
+0:0:0:0:0:0:0:1 - - [27/Sep/2025:14:34:55 +0530] "POST /Employe_Management_Hibernate/login HTTP/1.1" 200 -

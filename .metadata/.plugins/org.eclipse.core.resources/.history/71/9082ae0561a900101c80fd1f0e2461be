@@ -1,0 +1,14 @@
+package com.Entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Pets {
+@Id
+private int pid;
+private String pname;
+private String gender;
+
+
+}

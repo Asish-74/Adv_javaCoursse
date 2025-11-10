@@ -1,0 +1,6 @@
+#Wed Aug 13 18:23:58 IST 2025
+__DEFAULT__=false
+expression=serever
+org.eclipse.help.ui.localSearch.master=true
+org.eclipse.sdk.Eclipse.master=true
+org.eclipse.sdk.Google.master=true

@@ -1,0 +1,42 @@
+package com.Entity;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
+
+@Entity
+public class Owner {
+@Id
+private int id;
+private String name ;
+
+@OneToOne(mappedBy = "owner", cascade = CascadeType.ALL)
+private Pets pet;
+
+public int getId() {
+	return id;
+}
+
+public void setId(int id) {
+	this.id = id;
+}
+
+public String getName() {
+	return name;
+}
+
+public void setName(String name) {
+	this.name = name;
+}
+
+public Pets getPet() {
+	return pet;
+}
+
+public void setPet(Pets pet) {
+	this.pet = pet;
+}
+
+
+}

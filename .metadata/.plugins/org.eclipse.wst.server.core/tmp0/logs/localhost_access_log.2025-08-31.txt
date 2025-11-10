@@ -1,0 +1,13 @@
+127.0.0.1 - - [31/Aug/2025:19:20:15 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:16 +0530] "GET /demoServlet3/home.jsp HTTP/1.1" 200 1299
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:17 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:21 +0530] "GET /demoServlet3/circle?radius=5 HTTP/1.1" 200 1371
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:30 +0530] "GET /demoServlet3/triangle?base=12&height= HTTP/1.1" 500 1389
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:35 +0530] "GET /demoServlet3/triangle?base=12&height=5 HTTP/1.1" 200 1372
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:39 +0530] "GET /demoServlet3/triangle?base=&height= HTTP/1.1" 500 1389
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:20:43 +0530] "GET /demoServlet3/circle?radius= HTTP/1.1" 500 1387
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:21:26 +0530] "GET /demoServlet3/home.jsp HTTP/1.1" 200 1326
+127.0.0.1 - - [31/Aug/2025:19:27:25 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:27:26 +0530] "GET /demoServlet3/home.jsp HTTP/1.1" 200 1326
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:27:26 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [31/Aug/2025:19:27:44 +0530] "GET /demoServlet3/circle?radius=5 HTTP/1.1" 200 1398

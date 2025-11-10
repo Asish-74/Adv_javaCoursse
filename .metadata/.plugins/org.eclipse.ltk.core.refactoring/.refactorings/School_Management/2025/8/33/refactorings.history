@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move element &apos;ParentDriver.java&apos; to &apos;School_Management/src/main/java/scool_management_driver&apos;&#x0D;&#x0A;- Original project: &apos;School_Management&apos;&#x0D;&#x0A;- Destination element: &apos;School_Management/src/main/java/scool_management_driver&apos;&#x0D;&#x0A;- Original element: &apos;school_management_services.ParentDriver.java&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move compilation unit" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;scool_management_driver" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;school_management_services{ParentDriver.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" patterns="*" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1755103849488" units="1" version="1.0"/>
+</session>

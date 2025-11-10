@@ -1,0 +1,33 @@
+package com.Servlets;
+
+import java.io.IOException;
+
+import javax.servlet.RequestDispatcher;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+import com.Entity.Doctor;
+import com.Services.DoctorServices;
+
+@WebServlet
+public class DoctorRegister extends HttpServlet {
+@Override
+protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	String name = req.getParameter("name");
+	String email = req.getParameter("email");
+	String password=req.getParameter("password");
+	String cpassword=req.getParameter("cpassword");
+	String specialization= req.getParameter("specialization");
+	Doctor doctor=new Doctor();
+	doctor.setDname(name);
+	doctor.setDemail(email);
+	doctor.setDpassword(password);
+	DoctorServices services= new DoctorServices();
+	services.save(doctor);
+	RequestDispatcher dispatcher = req.getRequestDispatcher("xyz.jsp");
+	dispatcher.forward(req, resp);
+}
+}
